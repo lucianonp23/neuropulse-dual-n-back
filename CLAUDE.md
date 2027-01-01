@@ -4,14 +4,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-NeuroPulse Dual N-Back: a browser-only working-memory trainer (dual n-back task). It started as a Google AI Studio app (see README.md / `metadata.json`). There is no backend and there are no tests.
+NeuroPulse Dual N-Back: a browser-only working-memory trainer (dual n-back task). It started as a Google AI Studio app (see README.md / `metadata.json`). There is no backend.
 
 ## Commands
 
 - `npm install`: install dependencies
 - `npm run dev`: Vite dev server on port 3000, bound to 0.0.0.0
 - `npm run build`: production build to `dist/`
-- `npm run lint`: type-check only (`vue-tsc --noEmit`, covers `.vue` SFCs). There is no ESLint and there are no tests.
+- `npm run lint`: type-check only (`vue-tsc --noEmit`, covers `.vue` SFCs). There is no ESLint.
+- `npm test`: Vitest. `test/*.test.ts` covers the logic, audio service and session rules; `test/app.test.ts` plays the whole app in jsdom. GitHub Actions runs it on every push.
 - `npm run preview`: serve the built `dist/`. Use this (not `dev`) to test PWA behavior; the service worker is only generated in production builds.
 - `npm run generate-pwa-assets`: regenerate the PNG/ICO icons in `public/` from `public/icon.svg` (config in `pwa-assets.config.ts`). Run it after changing the SVG.
 

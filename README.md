@@ -116,7 +116,7 @@ The app runs at `http://localhost:3000`.
 
 <!-- Edit freely; these are just suggestions -->
 - [ ] Session history with a progress chart
-- [ ] Unit tests for `game-logic.ts`
+- [x] Unit tests for `game-logic.ts`
 
 ## 👤 Author
 
