@@ -114,7 +114,7 @@ O app abre em `http://localhost:3000`.
 
 <!-- Edite à vontade; são só sugestões -->
 - [ ] Histórico de sessões com gráfico de evolução
-- [ ] Testes unitários para `game-logic.ts`
+- [x] Testes unitários para `game-logic.ts`
 
 ## 👤 Autor
 
